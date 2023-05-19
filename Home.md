@@ -10,7 +10,7 @@ Exercises done and not done:<br/>
 &emsp;&emsp;iii) ❌ <br/>
 &emsp;b)  ❌ <br/>
 2)<br/>
-&emsp;a) ✅ <br/>
+&emsp;a) 🟡  <br/>
 &emsp;b) ❌ <br/>
 &emsp;c) ❌<br/>
 
